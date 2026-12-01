@@ -1,0 +1,6 @@
+interface:
+  display_name: "Clean Up Markdown Files"
+  short_description: "Safely normalize Markdown without changing content"
+  default_prompt: "Use $cleanup-markdown-files to clean these Markdown files while preserving their authored content."
+policy:
+  allow_implicit_invocation: true
