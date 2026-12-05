@@ -24,6 +24,10 @@ More skills ship with my products:
 
 Python 3.9 or newer for the scripts. project-chats reads transcripts from `~/.claude`, `~/.codex` and `~/.gemini/antigravity` on your machine and writes only a small cache to `~/.cache/project-chats`. Nothing is sent anywhere.
 
+## Managing many skills
+
+If you run skills across Claude Code, Codex and Antigravity, [Skillroom](https://mindfulapps.xyz/skillroom/?utm_source=github&utm_medium=referral&utm_campaign=agent_skills&utm_content=skills_readme) is a free desktop app I make for keeping them in order. It shows what each skill adds to every session, lets you set skills to Automatic, Manual or Parked, and keeps your local edits when a skill updates.
+
 ## License
 
 [MIT](LICENSE)
